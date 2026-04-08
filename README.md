@@ -11,7 +11,8 @@ Reducir la volatilidad del margen operativo mediante derivados financieros, comp
 * **Tecnología:** Pandas, NumPy, SciPy (Optimización).
 
 ## 📈 Resultado Clave
-La cobertura cambiaria dinámica con **Zero-Cost Collar** resultó ser la más efectiva, capitalizando el *natural hedge* entre el tipo de cambio y el combustible para maximizar la estabilidad del flujo de caja.
+La cobertura cambiaria dinámica con **FX Forward Táctico Conservador** resultó ser la más efectiva, aunque los resultados muestran que la estrategia más efectiva no es una cobertura amplia ni permanente, sino una cobertura cambiaria aplicada de forma parcial, táctica y 
+conservadora.
 
 ---
 *Desarrollado para análisis de riesgo y planeación financiera estratégica.*
