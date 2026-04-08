@@ -6,7 +6,7 @@ Framework de backtesting en **Python** para evaluar estrategias de cobertura fin
 Reducir la volatilidad del margen operativo mediante derivados financieros, comparando estrategias estáticas vs. dinámicas.
 
 ## 🛠️ Stack & Metodología
-* **Lógica:** Hedge Ratio dinámico (Mínima Varianza) y estructuras Zero-Cost Collar.
+* **Método:** FX Forward Táctico Conservador.
 * **Métricas:** VaR, Reducción de Varianza, Drawdown y Costo Efectivo.
 * **Tecnología:** Pandas, NumPy, SciPy (Optimización).
 
